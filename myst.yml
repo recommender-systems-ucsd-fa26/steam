@@ -35,6 +35,8 @@ project:
           children:
             - file: model_evals_edwin.ipynb
               title: "Edwin: models and evaluation"
+            - file: steam_price_baselines_evan.ipynb
+              title: "Evan: price baselines"
 site:
   template: book-theme
   options:
