@@ -23,6 +23,8 @@ project:
     - file: related_work.ipynb
     - title: Notebooks
       children:
+        - file: workbook.ipynb
+          title: "Submission workbook"
         - title: EDA
           children:
             - file: steam_price_eda_karina.ipynb
